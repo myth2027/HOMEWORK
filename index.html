@@ -1,0 +1,335 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+    font-family:Segoe UI,sans-serif;
+    background:#f5f8ff;
+}
+.navbar{
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+.hero{
+    background:linear-gradient(90deg,#002b87,#0b6bff);
+    color:#fff;
+    border-radius:0 0 25px 25px;
+    padding:60px 0;
+}
+.hero img{
+    max-height:380px;
+}
+.btn-custom{
+    background:#0d6efd;
+    color:#fff;
+}
+.section-title{
+    text-align:center;
+    font-weight:700;
+    color:#0b2c7f;
+    margin-bottom:40px;
+}
+.about-card,.mission,.service,.feedback{
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+.service{
+    transition:.3s;
+}
+.service:hover{
+    transform:translateY(-8px);
+}
+footer{
+    background:#001f5c;
+    color:#fff;
+}
+.social a{
+    color:#fff;
+    font-size:20px;
+    margin-left:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold text-primary" href="#">
+<i class="bi bi-bootstrap-fill"></i> MyPortfolio
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav mx-auto fw-semibold">
+<li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Feedback</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+</ul>
+
+<div class="text-primary fw-bold">
+<i class="bi bi-calendar-event"></i>
+<span id="clock"></span>
+</div>
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-6 text-center text-lg-start">
+<h5>Welcome to</h5>
+<h1 class="display-3 fw-bold">My Portfolio</h1>
+<p class="lead">
+Web Developer | Digital Marketer | Problem Solver
+</p>
+
+<div class="mt-4">
+<a href="#" class="btn btn-light px-4 me-3">Learn More</a>
+<a href="#" class="btn btn-outline-light px-4">Contact Me</a>
+</div>
+</div>
+
+<div class="col-lg-6 text-center mt-5 mt-lg-0">
+<img src="hero.png" class="img-fluid" alt="">
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section class="py-5">
+<div class="container">
+
+<div class="about-card p-4">
+<div class="row align-items-center">
+
+<div class="col-lg-4">
+<img src="about.jpg" class="img-fluid rounded-4" alt="">
+</div>
+
+<div class="col-lg-8 mt-4 mt-lg-0">
+<h2 class="fw-bold text-primary">
+<i class="bi bi-person-circle"></i> About Me
+</h2>
+
+<p class="mt-3">
+Hi, I'm Nazmul Husain. I'm a professional Web Developer &
+Digital Marketer with a passion for creating modern,
+responsive and user-friendly websites. I love turning ideas
+into reality through clean code and smart marketing.
+</p>
+
+<div class="row text-center mt-4">
+<div class="col">
+<i class="bi bi-code-slash fs-2 text-primary"></i>
+<p class="fw-bold mt-2">Web Development</p>
+</div>
+
+<div class="col">
+<i class="bi bi-megaphone fs-2 text-primary"></i>
+<p class="fw-bold mt-2">Marketing</p>
+</div>
+
+<div class="col">
+<i class="bi bi-check-circle fs-2 text-primary"></i>
+<p class="fw-bold mt-2">Clean Code</p>
+</div>
+</div>
+
+<a href="#" class="btn btn-primary mt-3">Read More</a>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Mission -->
+<section class="pb-5">
+<div class="container">
+
+<div class="mission p-4">
+<div class="row text-center">
+
+<div class="col-md-6 border-end">
+<i class="bi bi-bullseye fs-1 text-primary"></i>
+<h4 class="fw-bold mt-3">Our Mission</h4>
+<p>
+Deliver high-quality digital solutions that help businesses grow.
+</p>
+</div>
+
+<div class="col-md-6 mt-4 mt-md-0">
+<i class="bi bi-eye fs-1 text-primary"></i>
+<h4 class="fw-bold mt-3">Our Vision</h4>
+<p>
+Become a trusted digital partner for clients worldwide.
+</p>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- Services -->
+<section class="pb-5">
+<div class="container">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+<div class="service text-center p-4 h-100">
+<i class="bi bi-laptop fs-1 text-primary"></i>
+<h5 class="fw-bold mt-3">Web Development</h5>
+<p>Modern & responsive website development.</p>
+<a href="#" class="btn btn-primary btn-sm">Learn More</a>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="service text-center p-4 h-100">
+<i class="bi bi-megaphone fs-1 text-primary"></i>
+<h5 class="fw-bold mt-3">Digital Marketing</h5>
+<p>Grow your business with smart marketing.</p>
+<a href="#" class="btn btn-primary btn-sm">Learn More</a>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="service text-center p-4 h-100">
+<i class="bi bi-cart fs-1 text-primary"></i>
+<h5 class="fw-bold mt-3">E-Commerce</h5>
+<p>Build online stores with secure payment.</p>
+<a href="#" class="btn btn-primary btn-sm">Learn More</a>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="service text-center p-4 h-100">
+<i class="bi bi-gear fs-1 text-primary"></i>
+<h5 class="fw-bold mt-3">Maintenance</h5>
+<p>Keep your website safe & updated.</p>
+<a href="#" class="btn btn-primary btn-sm">Learn More</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Feedback -->
+<section class="pb-5">
+<div class="container">
+
+<h2 class="section-title">Client Feedback</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="feedback p-3 text-center">
+<img src="client1.jpg" width="70" class="rounded-circle mb-3">
+<div class="text-warning mb-2">★★★★★</div>
+<p>"Excellent service! My website is now faster and more professional."</p>
+<h6>Rahim Ahmed</h6>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feedback p-3 text-center">
+<img src="client2.jpg" width="70" class="rounded-circle mb-3">
+<div class="text-warning mb-2">★★★★★</div>
+<p>"Very responsive and highly recommended!"</p>
+<h6>Nusrat Jahan</h6>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feedback p-3 text-center">
+<img src="client3.jpg" width="70" class="rounded-circle mb-3">
+<div class="text-warning mb-2">★★★★★</div>
+<p>"Great experience. Delivered my project on time."</p>
+<h6>Hasan Mahmud</h6>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer class="py-3">
+<div class="container d-flex justify-content-between align-items-center flex-wrap">
+
+<div>
+© 2026 Nazmul Husain. All Rights Reserved.
+</div>
+
+<div class="social">
+<a href="#"><i class="bi bi-facebook"></i></a>
+<a href="#"><i class="bi bi-twitter"></i></a>
+<a href="#"><i class="bi bi-linkedin"></i></a>
+<a href="#"><i class="bi bi-youtube"></i></a>
+</div>
+
+</div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
